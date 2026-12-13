@@ -1,5 +1,5 @@
 /* ==========================================================
-   Dopamine Inn — menu data + rendering
+   Dopamine — menu data + rendering
    EVERYTHING below in MENU is demonstration content.
    - Edit names, descriptions and prices right here.
    - price: null shows "—". Use a number (e.g. 350) to show ৳ 350.
