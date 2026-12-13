@@ -1,5 +1,5 @@
 /* ==========================================================
-   Dopamine Inn — form validation + confirmation
+   Dopamine — form validation + confirmation
    Used by the reservation and contact forms.
    Nothing is sent unless SITE.formEndpoint (js/script.js) is set.
    Without an endpoint, the confirmation says plainly that the
@@ -106,7 +106,7 @@
       const copyBtn = panel.querySelector('[data-copy]');
       copyBtn.addEventListener('click', async () => {
         const label = copyBtn.querySelector('span');
-        try { await navigator.clipboard.writeText('Dopamine Inn ' + kind + '\n' + panel.dataset.copy); label.textContent = 'Copied'; }
+        try { await navigator.clipboard.writeText('Dopamine ' + kind + '\n' + panel.dataset.copy); label.textContent = 'Copied'; }
         catch { label.textContent = 'Select the text above to copy'; }
         setTimeout(() => (label.textContent = 'Copy details'), 2500);
       });
