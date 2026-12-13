@@ -1,5 +1,5 @@
 /* ==========================================================
-   Dopamine Inn — gallery data, filtering and lightbox
+   Dopamine — gallery data, filtering and lightbox
    Add photos by appending to PHOTOS. Filter buttons are built
    from the `cat` values, so a new category appears on its own.
    To add food photos: save them in assets/images/food/ and add e.g.
