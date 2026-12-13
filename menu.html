@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Dopamine Inn, Barishal</title>
+<meta name="description" content="Browse the Dopamine Inn menu by category or search for a dish. Sample menu with starters, burgers, mains, pasta, drinks and desserts.">
+<meta name="theme-color" content="#241c18">
+<meta property="og:type" content="restaurant">
+<meta property="og:site_name" content="Dopamine Inn">
+<meta property="og:title" content="Menu | Dopamine Inn, Barishal">
+<meta property="og:description" content="Browse the Dopamine Inn menu by category or search for a dish. Sample menu with starters, burgers, mains, pasta, drinks and desserts.">
+<meta property="og:image" content="assets/images/og-cover.jpg"><!-- after deploying, change to the full https:// address of this image -->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav on-dark"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Dopamine Inn, home"><img src="assets/images/logo-mark.png" alt="" width="40" height="34"><span>Dopamine Inn</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="siteNav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html" aria-current="page">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reservation.html">Reservations</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</div></header>
+<main id="main">
+
+<section class="page-head page-head--plain on-dark">
+  <div class="wrap"><h1>The menu</h1><p>Search the dishes or browse by category.</p></div>
+</section>
+<div class="menu-bar">
+  <div class="wrap">
+    <div class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><label class="sr-only" for="menuSearch">Search the menu</label><input type="search" id="menuSearch" placeholder="Search dishes, e.g. burger" autocomplete="off"></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+  </div>
+</div>
+<section class="section" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="menu-meta"><p class="note" style="margin:0">Sample menu. Dishes and prices will be confirmed by Dopamine Inn.</p><p class="note" style="margin:0" id="menuCount" aria-live="polite"></p></div>
+    <div id="menuRoot"></div>
+    <div class="empty" id="menuEmpty" hidden><h2>No dishes match that search</h2><p>Check the spelling or try a different word.</p><button class="btn btn--dark" type="button" id="menuClear">Clear search and filters</button></div>
+    <noscript><p>The menu needs JavaScript. Please enable it or ask us in person.</p></noscript>
+  </div>
+</section>
+
+</main>
+<footer class="footer on-dark">
+<div class="wrap">
+  <div class="footer-grid">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/images/logo-mark.png" alt="" width="40" height="34"><span>Dopamine Inn</span></a>
+      <p>Good Food. Great Mood. Pure Dopamine.</p>
+      <a class="social" href="https://www.facebook.com/dopamine.inn/" data-site="facebook" target="_blank" rel="noopener" aria-label="Dopamine Inn on Facebook (opens in a new tab)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+    </div>
+    <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reservation.html">Reservations</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h3>Visit</h3>
+      <ul>
+        <li data-site="address">C &amp; B No. 1 Poll, Barishal, Barisal, Bangladesh, 8200</li>
+        <li data-site="phone">[Add phone number]</li>
+        <li data-site="email">[Add email address]</li>
+        <li><ul class="hours" data-site="hours"><li><span>[Add days]</span><span>[Add opening hours]</span></li></ul></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">&copy; <span data-year>2026</span> Dopamine Inn, Barishal. All rights reserved.</p>
+</div>
+</footer>
+<button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+<script src="js/script.js" defer></script>
+<script src="js/menu.js" defer></script>
+</body>
+</html>
