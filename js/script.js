@@ -1,10 +1,10 @@
 /* ==========================================================
-   Dopamine Inn — shared behaviour + site settings
+   Dopamine — shared behaviour + site settings
    Edit SITE below: phone, email, hours and the form endpoint
    update on every page automatically.
    ========================================================== */
 window.SITE = {
-  name: 'Dopamine Inn',
+  name: 'Dopamine',
   address: 'C & B No. 1 Poll, Barishal, Barisal, Bangladesh, 8200',
   phone: '[Add phone number]',          // e.g. '+880 1XXX-XXXXXX'
   email: '[Add email address]',         // e.g. 'hello@yourdomain.com'
